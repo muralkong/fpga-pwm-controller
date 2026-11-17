@@ -1,0 +1,8 @@
+{
+  "clock_hz": 50000000,
+  "pwm_hz": 50000,
+  "duty": 0.5,
+  "deadtime_ns": 100,
+  "cycles": 4,
+  "note": "Reference values for CLI flags; the app does not read this file automatically."
+}

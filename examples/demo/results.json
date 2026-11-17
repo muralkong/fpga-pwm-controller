@@ -1,0 +1,18 @@
+{
+  "clock_hz": 50000000,
+  "requested_pwm_hz": 50000,
+  "actual_pwm_hz": 50000.0,
+  "requested_duty": 0.5,
+  "raw_duty": 0.5,
+  "requested_deadtime_ns": 100,
+  "actual_deadtime_ns": 100.0,
+  "period_ticks": 1000,
+  "duty_ticks": 500,
+  "dead_ticks": 5,
+  "cycles": 4,
+  "samples": 4000,
+  "overlap_samples": 0,
+  "effective_high_duty": 0.495,
+  "effective_low_duty": 0.495,
+  "scope": "Python steady-enabled reference model; RTL reset/config synchronization verified by separate HDL testbench."
+}
